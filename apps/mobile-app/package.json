@@ -22,13 +22,13 @@
     "expo-camera": "^17.0.10",
     "expo-router": "^6.0.23",
     "expo-status-bar": "^3.0.9",
-    "react": "^19.1.0",
+    "react": "^19.2.7",
     "react-native": "0.81.5",
     "react-native-safe-area-context": "~5.6.0",
     "react-native-screens": "~4.16.0"
   },
   "devDependencies": {
-    "@types/react": "^19.2.14",
+    "@types/react": "^19.2.16",
     "oxlint": "^1.50.0",
     "typescript": "^5.9.3"
   }
